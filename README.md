@@ -1,4 +1,4 @@
 # 1st_repo-demo
 This is my first git repository.
 <br>
-Author-Shripad Bhagat
+Author-Shripad (khandani sir name)
